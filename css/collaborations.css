@@ -1,0 +1,165 @@
+/* ==========================================================
+   Layth Abou Tafich – Photography Portfolio
+   collaborations.css
+   Collaborations page grid & cards
+   ========================================================== */
+
+
+/* ──────────────────────────────────────────────────────────
+   Section wrapper
+   ────────────────────────────────────────────────────────── */
+.collab-section {
+  padding-block: var(--sp-16) var(--sp-24);
+}
+
+
+/* ──────────────────────────────────────────────────────────
+   Grid  — 3 columns on desktop, 2 on tablet, 1 on mobile
+   ────────────────────────────────────────────────────────── */
+.collab-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1px;                       /* hairline editorial gap */
+  background-color: var(--c-border);
+  border: 1px solid var(--c-border);
+}
+
+
+/* ──────────────────────────────────────────────────────────
+   Individual Card
+   ────────────────────────────────────────────────────────── */
+.collab-card {
+  position: relative;
+  background-color: var(--c-bg);
+  padding: var(--sp-8) var(--sp-8) var(--sp-6);
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-3);
+  min-height: 160px;
+  overflow: hidden;
+  transition: background-color 0.35s ease;
+}
+
+.collab-card::before {
+  /* accent fill on hover — slides up from bottom */
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-color: var(--c-accent-warm);
+  transform: translateY(100%);
+  transition: transform 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+  z-index: 0;
+}
+
+.collab-card:hover::before {
+  transform: translateY(0);
+}
+
+/* ── Index number ── */
+.collab-card__index {
+  font-family: var(--font-sans);
+  font-size: var(--text-xs);
+  font-weight: 500;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--c-text-muted);
+  position: relative;
+  z-index: 1;
+  transition: color 0.3s ease;
+}
+
+.collab-card:hover .collab-card__index {
+  color: rgba(255, 255, 255, 0.60);
+}
+
+/* ── Name ── */
+.collab-card__name {
+  font-family: var(--font-serif);
+  font-size: clamp(var(--text-xl), 1.8vw, var(--text-2xl));
+  font-weight: 300;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+  color: var(--c-text);
+  margin: 0;
+  position: relative;
+  z-index: 1;
+  transition: color 0.3s ease 0.05s;
+}
+
+.collab-card:hover .collab-card__name {
+  color: #ffffff;
+}
+
+/* ── Decorative bottom line ── */
+.collab-card__line {
+  position: absolute;
+  bottom: 0;
+  left: var(--sp-8);
+  right: var(--sp-8);
+  height: 1px;
+  background-color: var(--c-border);
+  transform-origin: left;
+  transition:
+    background-color 0.3s ease,
+    transform        0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.collab-card:hover .collab-card__line {
+  background-color: rgba(255, 255, 255, 0.25);
+  transform: scaleX(0.4);
+}
+
+
+/* ──────────────────────────────────────────────────────────
+   Dark-mode overrides
+   ────────────────────────────────────────────────────────── */
+html.dark .collab-grid {
+  background-color: var(--c-border);
+}
+
+html.dark .collab-card {
+  background-color: var(--c-bg);
+}
+
+html.dark .collab-card:hover .collab-card__name {
+  color: #ffffff;
+}
+
+
+/* ──────────────────────────────────────────────────────────
+   Responsive — Tablet (≤ 900 px)  →  2 columns
+   ────────────────────────────────────────────────────────── */
+@media (max-width: 900px) {
+  .collab-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .collab-card {
+    min-height: 140px;
+    padding: var(--sp-6) var(--sp-6) var(--sp-5);
+  }
+
+  .collab-card__name {
+    font-size: clamp(var(--text-lg), 3vw, var(--text-xl));
+  }
+}
+
+
+/* ──────────────────────────────────────────────────────────
+   Responsive — Mobile (≤ 480 px)  →  1 column
+   ────────────────────────────────────────────────────────── */
+@media (max-width: 480px) {
+  .collab-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .collab-card {
+    min-height: 120px;
+    padding: var(--sp-6) var(--sp-4) var(--sp-5);
+  }
+
+  /* Show bottom line always (no hover on touch) */
+  .collab-card__line {
+    display: none;
+  }
+}
