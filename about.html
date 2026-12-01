@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="About Layth Abou Tafich – Photographer" />
+  <title>About | Layth Abou Tafich</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Inter:wght@300;400;500&display=swap"
+    rel="stylesheet" />
+  <script>
+    (function () {
+      try {
+        if (localStorage.getItem('lat-theme') === 'dark') {
+          document.documentElement.classList.add('dark');
+        }
+      } catch (e) { /* storage unavailable */ }
+    })();
+  </script>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/motion.css" />
+  <link rel="stylesheet" href="css/dark-mode.css" />
+</head>
+
+<body>
+
+  <!-- ===== HEADER / NAV ===== -->
+  <header class="site-header" id="site-header">
+    <div class="container">
+      <a href="index.html" class="logo">
+        <span class="logo-name">Layth Abou Tafich</span>
+        <span class="logo-sub">Photography</span>
+      </a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="portfolio.html">Portfolio</a></li>
+          <li><a href="about.html" class="active">About</a></li>
+          <li><a href="journey.html">Journey</a></li>
+          <li><a href="collaborations.html">Collaborations</a></li>
+          <li><a href="branding.html">Branding</a></li>
+          <li class="nav-contact-item">
+            <a href="contact.html">Contact</a>
+            <a href="https://www.instagram.com/laythproduction_uae?lqvp=MW96c29wamI3ZGNsMA==&utm_source=chatgpt.com"
+              class="nav-social-icon" target="_blank" rel="noopener noreferrer"
+              aria-label="Layth Abou Tafich on Instagram">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+                <circle cx="12" cy="12" r="4" />
+                <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
+              </svg>
+            </a>
+            <a href="mailto:laythuae5110@gmail.com" class="nav-social-icon"
+              aria-label="Email Layth Abou Tafich at laythuae5110@gmail.com">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="4" width="20" height="16" rx="2" />
+                <path d="M2 7l10 7 10-7" />
+              </svg>
+            </a>
+          </li>
+          <li class="nav-book-item">
+            <a href="contact.html#contact-heading" class="btn-book-now">Book Now</a>
+          </li>
+        </ul>
+      </nav>
+      <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to dark mode" aria-pressed="false"
+        title="Switch to dark mode">
+        <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+          <circle cx="12" cy="12" r="4" />
+          <path
+            d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41" />
+        </svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+          <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+        </svg>
+      </button>
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ===== MAIN CONTENT ===== -->
+  <main id="main-content">
+
+    <!-- ── Page Banner ───────────────────────────────────── -->
+    <section class="page-banner" aria-labelledby="page-title">
+      <div class="container">
+        <p class="section-label">The Photographer</p>
+        <h1 id="page-title">About Me</h1>
+      </div>
+    </section>
+
+    <!-- ── Main About: Portrait + Bio ───────────────────── -->
+    <section class="about-section" aria-labelledby="about-bio-heading">
+      <div class="container">
+        <div class="about-grid">
+
+          <!-- Portrait -->
+          <div class="about-image">
+            <img src="images/layth-profile.jpg"
+                 class="layth-profile"
+                 alt="Layth Abou Tafich, photographer and creative director"
+                 loading="eager" />
+            <!-- Optional: small accent image below portrait -->
+            <div class="about-image-accent" aria-hidden="true"></div>
+          </div>
+
+          <!-- Biography text -->
+          <div class="about-text">
+            <h2 id="about-bio-heading">Layth Abou Tafich</h2>
+            <p class="about-lead">
+              <!-- Add one striking opening sentence here -->
+            </p>
+            <p>
+              <!-- Bio paragraph 1: background and origin story -->
+            </p>
+            <p>
+              <!-- Bio paragraph 2: approach, style, what drives the work -->
+            </p>
+            <p>
+              <!-- Bio paragraph 3: current focus, collaborations, or projects -->
+            </p>
+            <a href="contact.html" class="btn btn-outline">Work Together</a>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Artistic Vision ───────────────────────────────── -->
+    <section class="vision-section" aria-labelledby="vision-heading">
+      <div class="container">
+        <div class="vision-inner">
+          <div class="vision-label-col">
+            <p class="section-label vertical-label">Artistic Vision</p>
+          </div>
+          <div class="vision-content">
+            <h2 id="vision-heading">
+              <!-- A single evocative headline about artistic vision -->
+            </h2>
+            <div class="vision-columns">
+              <p><!-- Vision paragraph 1 --></p>
+              <p><!-- Vision paragraph 2 --></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Photographic Approach ─────────────────────────── -->
+    <section class="approach-section" aria-labelledby="approach-heading">
+      <div class="container">
+        <header class="section-header">
+          <p class="section-label">Process &amp; Craft</p>
+          <h2 id="approach-heading">The Approach</h2>
+        </header>
+        <div class="approach-grid">
+
+          <div class="approach-item">
+            <span class="approach-number">01</span>
+            <h3><!-- Approach title 1 --></h3>
+            <p><!-- Approach description 1 --></p>
+          </div>
+
+          <div class="approach-item">
+            <span class="approach-number">02</span>
+            <h3><!-- Approach title 2 --></h3>
+            <p><!-- Approach description 2 --></p>
+          </div>
+
+          <div class="approach-item">
+            <span class="approach-number">03</span>
+            <h3><!-- Approach title 3 --></h3>
+            <p><!-- Approach description 3 --></p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Specialisations ───────────────────────────────── -->
+    <section class="skills-section" aria-labelledby="skills-heading">
+      <div class="container">
+        <header class="section-header">
+          <p class="section-label">Expertise</p>
+          <h2 id="skills-heading">Specialisations</h2>
+        </header>
+        <ul class="skills-list">
+          <!--
+            Skill item structure:
+            <li class="skill-item">
+              <span class="skill-name">Portrait Photography</span>
+            </li>
+          -->
+        </ul>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <span class="footer-name">Layth Abou Tafich</span>
+          <span class="footer-tagline">Photography</span>
+        </div>
+        <nav class="footer-nav" aria-label="Footer navigation">
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="portfolio.html">Portfolio</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="journey.html">Journey</a></li>
+            <li><a href="collaborations.html">Collaborations</a></li>
+            <li><a href="branding.html">Branding</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+        <p class="footer-copy">&copy; <span id="year"></span> Layth Abou Tafich. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/theme.js"></script>
+  <script src="js/motion.js"></script>
+</body>
+
+</html>

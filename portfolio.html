@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfolio of Layth Abou Tafich – Photography" />
+  <title>Portfolio | Layth Abou Tafich</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Inter:wght@300;400;500&display=swap"
+    rel="stylesheet" />
+  <script>
+    (function () {
+      try {
+        if (localStorage.getItem('lat-theme') === 'dark') {
+          document.documentElement.classList.add('dark');
+        }
+      } catch (e) { /* storage unavailable */ }
+    })();
+  </script>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/motion.css" />
+  <link rel="stylesheet" href="css/dark-mode.css" />
+  <link rel="stylesheet" href="css/portfolio-categories.css" />
+</head>
+
+<body>
+
+  <!-- ===== HEADER / NAV ===== -->
+  <header class="site-header" id="site-header">
+    <div class="container">
+      <a href="index.html" class="logo">
+        <span class="logo-name">Layth Abou Tafich</span>
+        <span class="logo-sub">Photography</span>
+      </a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="portfolio.html" class="active">Portfolio</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="journey.html">Journey</a></li>
+          <li><a href="collaborations.html">Collaborations</a></li>
+          <li><a href="branding.html">Branding</a></li>
+          <li class="nav-contact-item">
+            <a href="contact.html">Contact</a>
+            <a href="https://www.instagram.com/laythproduction_uae?lqvp=MW96c29wamI3ZGNsMA==&utm_source=chatgpt.com"
+              class="nav-social-icon" target="_blank" rel="noopener noreferrer"
+              aria-label="Layth Abou Tafich on Instagram">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+                <circle cx="12" cy="12" r="4" />
+                <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
+              </svg>
+            </a>
+            <a href="mailto:laythuae5110@gmail.com" class="nav-social-icon"
+              aria-label="Email Layth Abou Tafich at laythuae5110@gmail.com">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="4" width="20" height="16" rx="2" />
+                <path d="M2 7l10 7 10-7" />
+              </svg>
+            </a>
+          </li>
+          <li class="nav-book-item">
+            <a href="contact.html#contact-heading" class="btn-book-now">Book Now</a>
+          </li>
+        </ul>
+      </nav>
+      <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to dark mode" aria-pressed="false"
+        title="Switch to dark mode">
+        <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+          <circle cx="12" cy="12" r="4" />
+          <path
+            d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41" />
+        </svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+          <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+        </svg>
+      </button>
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ===== MAIN CONTENT ===== -->
+  <main id="main-content">
+
+    <!-- ── Page Banner ───────────────────────────────────── -->
+    <section class="page-banner" aria-labelledby="page-title">
+      <div class="container">
+        <p class="section-label">The Work</p>
+        <h1 id="page-title">Portfolio</h1>
+        <p class="page-banner-sub">
+          Four disciplines. One visual language.
+        </p>
+      </div>
+    </section>
+
+    <!-- ── Category Grid ─────────────────────────────────── -->
+    <section class="cat-grid-section" aria-labelledby="cat-grid-heading">
+      <div class="container">
+
+        <h2 id="cat-grid-heading" class="visually-hidden">Photography Categories</h2>
+
+        <div class="cat-grid">
+
+          <!-- ── 01 · Restaurant Photography ── -->
+          <a href="portfolio-restaurant.html" class="cat-frame" data-index="01"
+            aria-label="View Restaurant Photography">
+
+            <div class="cat-frame__image">
+              <img src="images-compressed/تصوير الطعام/DSC_8351 copy.jpg"
+                   alt="Restaurant photography by Layth Abou Tafich"
+                   loading="eager" />
+            </div>
+
+            <div class="cat-frame__overlay" aria-hidden="true"></div>
+
+            <div class="cat-frame__body">
+              <span class="cat-frame__index">01</span>
+              <h3 class="cat-frame__title">Restaurant<br />Photography</h3>
+              <p class="cat-frame__sub">Food &amp; Dining</p>
+              <span class="cat-frame__cta">
+                Explore
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                  stroke-linejoin="round" aria-hidden="true">
+                  <path d="M5 12h14M13 6l6 6-6 6" />
+                </svg>
+              </span>
+            </div>
+
+          </a>
+
+          <!-- ── 02 · Fashion & Model Photography ── -->
+          <a href="portfolio-fashion.html" class="cat-frame" data-index="02"
+            aria-label="View Fashion and Model Photography">
+
+            <div class="cat-frame__image">
+              <img src="images-compressed/تصوير موديل - سوزانا/DSC_8939 copy.jpg"
+                   alt="Fashion and model photography by Layth Abou Tafich"
+                   loading="eager" />
+            </div>
+
+            <div class="cat-frame__overlay" aria-hidden="true"></div>
+
+            <div class="cat-frame__body">
+              <span class="cat-frame__index">02</span>
+              <h3 class="cat-frame__title">Fashion &amp;<br />Model</h3>
+              <p class="cat-frame__sub">Editorial · Portrait</p>
+              <span class="cat-frame__cta">
+                Explore
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                  stroke-linejoin="round" aria-hidden="true">
+                  <path d="M5 12h14M13 6l6 6-6 6" />
+                </svg>
+              </span>
+            </div>
+
+          </a>
+
+          <!-- ── 03 · Event Photography ── -->
+          <a href="portfolio-events.html" class="cat-frame" data-index="03" aria-label="View Event Photography">
+
+            <div class="cat-frame__image">
+              <img src="images-compressed/تصوير الحفلات - دياناحداد/DSC_9443 copy.jpg"
+                   alt="Event photography by Layth Abou Tafich"
+                   loading="eager" />
+            </div>
+
+            <div class="cat-frame__overlay" aria-hidden="true"></div>
+
+            <div class="cat-frame__body">
+              <span class="cat-frame__index">03</span>
+              <h3 class="cat-frame__title">Event<br />Photography</h3>
+              <p class="cat-frame__sub">Concerts · Celebrations</p>
+              <span class="cat-frame__cta">
+                Explore
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                  stroke-linejoin="round" aria-hidden="true">
+                  <path d="M5 12h14M13 6l6 6-6 6" />
+                </svg>
+              </span>
+            </div>
+
+          </a>
+
+          <!-- ── 04 · Commercial Product Photography ── -->
+          <a href="portfolio-commercial.html" class="cat-frame" data-index="04"
+            aria-label="View Commercial Product Photography">
+
+            <div class="cat-frame__image">
+              <img src="images-compressed/تصوير منتجات - عطورات/2022_04_09_15_25_IMG_4699.JPG"
+                   alt="Commercial product photography by Layth Abou Tafich"
+                   loading="eager" />
+            </div>
+
+            <div class="cat-frame__overlay" aria-hidden="true"></div>
+
+            <div class="cat-frame__body">
+              <span class="cat-frame__index">04</span>
+              <h3 class="cat-frame__title">Commercial<br />Product</h3>
+              <p class="cat-frame__sub">Perfume · Fashion · Sport</p>
+              <span class="cat-frame__cta">
+                Explore
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                  stroke-linejoin="round" aria-hidden="true">
+                  <path d="M5 12h14M13 6l6 6-6 6" />
+                </svg>
+              </span>
+            </div>
+
+          </a>
+
+          <!-- ── 05 · Branding ── -->
+          <a href="branding.html" class="cat-frame" data-index="05"
+            aria-label="View Branding Projects">
+
+            <div class="cat-frame__placeholder" aria-hidden="true">
+              <span>Branding</span>
+            </div>
+
+            <div class="cat-frame__overlay" aria-hidden="true"></div>
+
+            <div class="cat-frame__body">
+              <span class="cat-frame__index">05</span>
+              <h3 class="cat-frame__title">Branding</h3>
+              <p class="cat-frame__sub">Identity · Visual Language</p>
+              <span class="cat-frame__cta">
+                Explore
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                  stroke-linejoin="round" aria-hidden="true">
+                  <path d="M5 12h14M13 6l6 6-6 6" />
+                </svg>
+              </span>
+            </div>
+
+          </a>
+
+        </div><!-- /cat-grid -->
+
+      </div>
+    </section>
+
+    <!-- ── CTA Strip ─────────────────────────────────────── -->
+    <section class="cta-strip" aria-labelledby="cta-heading">
+      <div class="container">
+        <h2 id="cta-heading">Interested in a Commission?</h2>
+        <p>Let's discuss your project.</p>
+        <a href="contact.html" class="btn btn-primary">Get in Touch</a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <span class="footer-name">Layth Abou Tafich</span>
+          <span class="footer-tagline">Photography</span>
+        </div>
+        <nav class="footer-nav" aria-label="Footer navigation">
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="portfolio.html">Portfolio</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="journey.html">Journey</a></li>
+            <li><a href="collaborations.html">Collaborations</a></li>
+            <li><a href="branding.html">Branding</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+        <p class="footer-copy">&copy; <span id="year"></span> Layth Abou Tafich. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/theme.js"></script>
+  <script src="js/motion.js"></script>
+</body>
+
+</html>

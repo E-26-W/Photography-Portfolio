@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Branding projects by Layth Abou Tafich – visual identity and brand photography" />
+  <title>Branding | Layth Abou Tafich</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Inter:wght@300;400;500&display=swap"
+    rel="stylesheet" />
+  <script>
+    (function () {
+      try {
+        if (localStorage.getItem('lat-theme') === 'dark') {
+          document.documentElement.classList.add('dark');
+        }
+      } catch (e) { /* storage unavailable */ }
+    })();
+  </script>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/motion.css" />
+  <link rel="stylesheet" href="css/dark-mode.css" />
+  <link rel="stylesheet" href="css/portfolio-categories.css" />
+  <link rel="stylesheet" href="css/branding.css" />
+</head>
+
+<body>
+
+  <!-- ===== HEADER / NAV ===== -->
+  <header class="site-header" id="site-header">
+    <div class="container">
+      <a href="index.html" class="logo">
+        <span class="logo-name">Layth Abou Tafich</span>
+        <span class="logo-sub">Photography</span>
+      </a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="portfolio.html" class="active">Portfolio</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="journey.html">Journey</a></li>
+          <li><a href="collaborations.html">Collaborations</a></li>
+          <li><a href="branding.html" class="active">Branding</a></li>
+          <li class="nav-contact-item">
+            <a href="contact.html">Contact</a>
+            <a href="https://www.instagram.com/laythproduction_uae?lqvp=MW96c29wamI3ZGNsMA==&utm_source=chatgpt.com"
+              class="nav-social-icon" target="_blank" rel="noopener noreferrer"
+              aria-label="Layth Abou Tafich on Instagram">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+                <circle cx="12" cy="12" r="4" />
+                <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
+              </svg>
+            </a>
+            <a href="mailto:laythuae5110@gmail.com" class="nav-social-icon"
+              aria-label="Email Layth Abou Tafich at laythuae5110@gmail.com">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="4" width="20" height="16" rx="2" />
+                <path d="M2 7l10 7 10-7" />
+              </svg>
+            </a>
+          </li>
+          <li class="nav-book-item">
+            <a href="contact.html#contact-heading" class="btn-book-now">Book Now</a>
+          </li>
+        </ul>
+      </nav>
+      <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to dark mode" aria-pressed="false"
+        title="Switch to dark mode">
+        <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+          <circle cx="12" cy="12" r="4" />
+          <path
+            d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41" />
+        </svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+          <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+        </svg>
+      </button>
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ===== MAIN CONTENT ===== -->
+  <main id="main-content">
+
+    <!-- ── Page Banner ───────────────────────────────────── -->
+    <section class="page-banner" aria-labelledby="page-title">
+      <div class="container">
+        <p class="section-label">
+          <a href="portfolio.html" class="branding-back-link">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M19 12H5M12 19l-7-7 7-7" />
+            </svg>
+            Portfolio
+          </a>
+        </p>
+        <h1 id="page-title">Branding</h1>
+        <p class="page-banner-sub">Visual identity through the lens.</p>
+      </div>
+    </section>
+
+    <!-- ── Branding Projects ─────────────────────────────── -->
+    <section class="branding-section" aria-labelledby="branding-heading">
+      <div class="container">
+
+        <div class="branding-section-header">
+          <span class="section-label">Projects</span>
+          <h2 id="branding-heading">Click for Show</h2>
+        </div>
+
+        <!--
+          Brand grid structure — each card is immediately followed
+          by its own detail panel (grid-column: 1 / -1).
+          On desktop (2-col) the panel naturally spans both columns
+          and appears below the row containing the card.
+          On mobile (1-col) it appears directly below its card.
+          No JS repositioning needed.
+        -->
+        <div class="brand-grid" id="brand-grid">
+
+          <!-- ── 01 · PLNTD ───────────────────────────── -->
+          <article
+            class="brand-card"
+            id="card-plntd"
+            tabindex="0"
+            role="button"
+            aria-expanded="false"
+            aria-controls="panel-plntd"
+          >
+            <span class="brand-card__bg-mark" aria-hidden="true">PLNTD</span>
+            <span class="brand-card__index" aria-hidden="true">01</span>
+            <span class="brand-card__status">Branding</span>
+            <div class="brand-card__body">
+              <h3 class="brand-card__name">PLNTD</h3>
+              <p class="brand-card__sector">Healthy Food</p>
+              <span class="brand-card__cta" aria-hidden="true">
+                <span class="brand-card__cta-open">View Project</span>
+                <span class="brand-card__cta-close">Close</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <path class="cta-arrow-open"  d="M5 12h14M13 6l6 6-6 6" />
+                  <path class="cta-arrow-close" d="M18 6L6 18M6 6l12 12" />
+                </svg>
+              </span>
+            </div>
+            <span class="brand-card__line" aria-hidden="true"></span>
+          </article>
+
+          <!-- Panel 01 — spans full width, sits after card-plntd in DOM -->
+          <div class="brand-detail-panel" id="panel-plntd" aria-hidden="true" aria-live="polite">
+            <div class="brand-detail-panel__inner">
+              <div class="brand-detail-panel__content" id="panel-plntd-content">
+                <!-- filled by JS -->
+              </div>
+            </div>
+          </div>
+
+          <!-- ── 02 · P PREMIUM ───────────────────────── -->
+          <article
+            class="brand-card"
+            id="card-ppremium"
+            tabindex="0"
+            role="button"
+            aria-expanded="false"
+            aria-controls="panel-ppremium"
+          >
+            <span class="brand-card__bg-mark" aria-hidden="true">P</span>
+            <span class="brand-card__index" aria-hidden="true">02</span>
+            <span class="brand-card__status">Branding</span>
+            <div class="brand-card__body">
+              <h3 class="brand-card__name">P PREMIUM</h3>
+              <p class="brand-card__sector">Gym</p>
+              <span class="brand-card__cta" aria-hidden="true">
+                <span class="brand-card__cta-open">View Project</span>
+                <span class="brand-card__cta-close">Close</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <path class="cta-arrow-open"  d="M5 12h14M13 6l6 6-6 6" />
+                  <path class="cta-arrow-close" d="M18 6L6 18M6 6l12 12" />
+                </svg>
+              </span>
+            </div>
+            <span class="brand-card__line" aria-hidden="true"></span>
+          </article>
+
+          <!-- Panel 02 — spans full width, sits after card-ppremium in DOM -->
+          <div class="brand-detail-panel" id="panel-ppremium" aria-hidden="true" aria-live="polite">
+            <div class="brand-detail-panel__inner">
+              <div class="brand-detail-panel__content" id="panel-ppremium-content">
+                <!-- filled by JS -->
+              </div>
+            </div>
+          </div>
+
+          <!-- ── 03 · Darco ────────────────────────────── -->
+          <article
+            class="brand-card"
+            id="card-darco"
+            tabindex="0"
+            role="button"
+            aria-expanded="false"
+            aria-controls="panel-darco"
+          >
+            <span class="brand-card__bg-mark" aria-hidden="true">Darco</span>
+            <span class="brand-card__index" aria-hidden="true">03</span>
+            <span class="brand-card__status">Branding</span>
+            <div class="brand-card__body">
+              <h3 class="brand-card__name">Darco</h3>
+              <p class="brand-card__sector">Real Estate L.L.C</p>
+              <span class="brand-card__cta" aria-hidden="true">
+                <span class="brand-card__cta-open">View Project</span>
+                <span class="brand-card__cta-close">Close</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <path class="cta-arrow-open"  d="M5 12h14M13 6l6 6-6 6" />
+                  <path class="cta-arrow-close" d="M18 6L6 18M6 6l12 12" />
+                </svg>
+              </span>
+            </div>
+            <span class="brand-card__line" aria-hidden="true"></span>
+          </article>
+
+          <!-- Panel 03 — spans full width, sits after card-darco in DOM -->
+          <div class="brand-detail-panel" id="panel-darco" aria-hidden="true" aria-live="polite">
+            <div class="brand-detail-panel__inner">
+              <div class="brand-detail-panel__content" id="panel-darco-content">
+                <!-- filled by JS -->
+              </div>
+            </div>
+          </div>
+
+          <!-- ── 04 · S ─────────────────────────────────── -->
+          <article
+            class="brand-card"
+            id="card-samiha"
+            tabindex="0"
+            role="button"
+            aria-expanded="false"
+            aria-controls="panel-samiha"
+          >
+            <span class="brand-card__bg-mark" aria-hidden="true">S</span>
+            <span class="brand-card__index" aria-hidden="true">04</span>
+            <span class="brand-card__status">Branding</span>
+            <div class="brand-card__body">
+              <h3 class="brand-card__name">S</h3>
+              <p class="brand-card__sector">Dr. Samiha Lutfi Medical Centers</p>
+              <span class="brand-card__cta" aria-hidden="true">
+                <span class="brand-card__cta-open">View Project</span>
+                <span class="brand-card__cta-close">Close</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <path class="cta-arrow-open"  d="M5 12h14M13 6l6 6-6 6" />
+                  <path class="cta-arrow-close" d="M18 6L6 18M6 6l12 12" />
+                </svg>
+              </span>
+            </div>
+            <span class="brand-card__line" aria-hidden="true"></span>
+          </article>
+
+          <!-- Panel 04 — spans full width, sits after card-samiha in DOM -->
+          <div class="brand-detail-panel" id="panel-samiha" aria-hidden="true" aria-live="polite">
+            <div class="brand-detail-panel__inner">
+              <div class="brand-detail-panel__content" id="panel-samiha-content">
+                <!-- filled by JS -->
+              </div>
+            </div>
+          </div>
+
+        </div><!-- /brand-grid -->
+
+      </div><!-- /container -->
+    </section>
+
+    <!-- ── CTA Strip ─────────────────────────────────────── -->
+    <section class="cta-strip" aria-labelledby="cta-heading">
+      <div class="container">
+        <h2 id="cta-heading">Ready to Build Your Brand?</h2>
+        <p>Let's create a visual identity that speaks for itself.</p>
+        <a href="contact.html" class="btn btn-primary">Get in Touch</a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <span class="footer-name">Layth Abou Tafich</span>
+          <span class="footer-tagline">Photography</span>
+        </div>
+        <nav class="footer-nav" aria-label="Footer navigation">
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="portfolio.html">Portfolio</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="journey.html">Journey</a></li>
+            <li><a href="collaborations.html">Collaborations</a></li>
+            <li><a href="branding.html">Branding</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+        <p class="footer-copy">&copy; <span id="year"></span> Layth Abou Tafich. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/theme.js"></script>
+  <script src="js/motion.js"></script>
+  <script src="js/branding.js"></script>
+
+</body>
+</html>

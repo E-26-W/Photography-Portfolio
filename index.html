@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Layth Abou Tafich – Professional Photography Portfolio" />
+  <title>Layth Abou Tafich | Photography</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Inter:wght@300;400;500&display=swap"
+    rel="stylesheet" />
+  <script>
+    (function () {
+      try {
+        if (localStorage.getItem('lat-theme') === 'dark') {
+          document.documentElement.classList.add('dark');
+        }
+      } catch (e) { /* storage unavailable */ }
+    })();
+  </script>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/motion.css" />
+  <link rel="stylesheet" href="css/dark-mode.css" />
+</head>
+
+<body>
+
+  <!-- ===== HEADER / NAV ===== -->
+  <header class="site-header" id="site-header">
+    <div class="container">
+      <a href="index.html" class="logo">
+        <span class="logo-name">Layth Abou Tafich</span>
+        <span class="logo-sub">Photography</span>
+      </a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="portfolio.html">Portfolio</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="journey.html">Journey</a></li>
+          <li><a href="collaborations.html">Collaborations</a></li>
+          <li><a href="branding.html">Branding</a></li>
+          <li class="nav-contact-item">
+            <a href="contact.html">Contact</a>
+            <a href="https://www.instagram.com/laythproduction_uae?lqvp=MW96c29wamI3ZGNsMA==&utm_source=chatgpt.com"
+              class="nav-social-icon" target="_blank" rel="noopener noreferrer"
+              aria-label="Layth Abou Tafich on Instagram">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+                <circle cx="12" cy="12" r="4" />
+                <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
+              </svg>
+            </a>
+            <a href="mailto:laythuae5110@gmail.com" class="nav-social-icon"
+              aria-label="Email Layth Abou Tafich at laythuae5110@gmail.com">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="4" width="20" height="16" rx="2" />
+                <path d="M2 7l10 7 10-7" />
+              </svg>
+            </a>
+          </li>
+          <li class="nav-book-item">
+            <a href="contact.html#contact-heading" class="btn-book-now">Book Now</a>
+          </li>
+        </ul>
+      </nav>
+      <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to dark mode" aria-pressed="false"
+        title="Switch to dark mode">
+        <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+          <circle cx="12" cy="12" r="4" />
+          <path
+            d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41" />
+        </svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+          <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+        </svg>
+      </button>
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ===== MAIN CONTENT ===== -->
+  <main id="main-content">
+
+    <!-- ── Hero — Full-Screen Video ────────────────────── -->
+    <section class="hero" aria-labelledby="hero-heading">
+
+      <!--
+        Video fills the full section as a background layer.
+        .hero-image-frame keeps the existing JS parallax + clip-path entrance hooks.
+        Desktop: video/compressed/hero-desktop.mp4  |  Mobile: video/compressed/hero-mobile.mp4
+        Source assigned at runtime by js/hero-video-switch.js.
+      -->
+      <div class="hero-image hero-image-frame" aria-hidden="true">
+        <video
+          id="hero-video"
+          class="hero-video"
+          muted
+          loop
+          playsinline
+          preload="metadata"
+          aria-hidden="true"
+        ></video>
+        <!-- gradient overlay — legibility without hiding the scene -->
+        <div class="hero-overlay" aria-hidden="true"></div>
+      </div>
+
+      <!-- Decorative accent kept for JS parallax hook -->
+      <div class="hero-image-accent" aria-hidden="true"></div>
+
+      <!--
+        .hero-text keeps the JS word-split + mouse-parallax + entrance hooks.
+        .hero-content-inner scopes the max-width / padding.
+      -->
+      <div class="hero-text hero-content" aria-label="Hero content">
+        <div class="hero-content-inner">
+          <p class="hero-label">Photography Portfolio</p>
+          <h1 id="hero-heading">
+            Layth<br />
+            Abou&nbsp;Tafich
+          </h1>
+          <p class="hero-sub">
+            Capturing moments that exist between light and shadow —
+            a visual language built on stillness and precision.
+          </p>
+          <div class="hero-actions">
+            <a href="portfolio.html" class="btn btn-primary">View Portfolio</a>
+            <a href="about.html" class="btn btn-ghost">About Me</a>
+          </div>
+        </div>
+
+        <!-- Scroll cue -->
+        <div class="hero-scroll-cue" aria-hidden="true">
+          <span class="hero-scroll-line"></span>
+          <span class="hero-scroll-label">Scroll</span>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- ── Intro Strip ────────────────────────────────────── -->
+    <section class="intro-strip">
+      <div class="container">
+        <div class="intro-strip-inner">
+          <span class="intro-strip-line"></span>
+          <p class="intro-strip-text">
+            Available for editorial, commercial &amp; portrait commissions
+          </p>
+          <span class="intro-strip-line"></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Featured Work ──────────────────────────────────── -->
+    <section class="featured" aria-labelledby="featured-heading">
+      <div class="container">
+
+        <header class="section-header">
+          <p class="section-label">Selected Work</p>
+          <h2 id="featured-heading">Featured</h2>
+          <a href="portfolio.html" class="section-link">View all work →</a>
+        </header>
+
+        <!-- Editorial asymmetric feature grid -->
+        <div class="featured-grid">
+
+          <!-- Large primary feature -->
+          <article class="feature-item feature-item--large" data-category="fashion">
+            <div class="feature-image">
+              <img src="images-compressed/تصوير موديل - سوزانا/DSC_8964 copy.jpg"
+                   alt="Model portrait session by Layth Abou Tafich"
+                   loading="eager" />
+            </div>
+            <div class="feature-caption">
+              <span class="feature-category">Fashion &amp; Model</span>
+              <h3 class="feature-title">Editorial Portrait</h3>
+            </div>
+          </article>
+
+          <!-- Secondary feature stack -->
+          <div class="feature-stack">
+
+            <article class="feature-item" data-category="restaurant">
+              <div class="feature-image">
+                <img src="images-compressed/تصوير الطعام/Shamiat Photos-049 copy.jpg"
+                     alt="Food photography by Layth Abou Tafich"
+                     loading="eager" />
+              </div>
+              <div class="feature-caption">
+                <span class="feature-category">Restaurant</span>
+                <h3 class="feature-title">Food &amp; Dining</h3>
+              </div>
+            </article>
+
+            <article class="feature-item" data-category="commercial">
+              <div class="feature-image">
+                <img src="images-compressed/تصوير منتجات - عطورات/2022_04_09_16_59_IMG_4697.JPG"
+                     alt="Perfume product photography by Layth Abou Tafich"
+                     loading="eager" />
+              </div>
+              <div class="feature-caption">
+                <span class="feature-category">Commercial</span>
+                <h3 class="feature-title">Product Photography</h3>
+              </div>
+            </article>
+
+          </div><!-- /feature-stack -->
+
+        </div><!-- /featured-grid -->
+
+      </div>
+    </section>
+
+    <!-- ── About Teaser ──────────────────────────────────── -->
+    <section class="about-teaser" aria-labelledby="teaser-heading">
+      <div class="container">
+        <div class="about-teaser-inner">
+
+          <div class="about-teaser-image" aria-hidden="true">
+            <img src="images/layth-profile.jpg"
+                 alt="Layth Abou Tafich, photographer and creative director"
+                 loading="lazy" />
+          </div>
+
+          <div class="about-teaser-text">
+            <p class="section-label">About the Photographer</p>
+            <h2 id="teaser-heading">A Vision Shaped<br />by Light</h2>
+            <p>
+              <!-- Add two or three sentences about artistic vision here -->
+            </p>
+            <a href="about.html" class="btn btn-outline">Read More</a>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ── CTA Strip ─────────────────────────────────────── -->
+    <section class="cta-strip" aria-labelledby="cta-heading">
+      <div class="container">
+        <h2 id="cta-heading">Let's Work Together</h2>
+        <p>Open to editorial, commercial, and fine art commissions.</p>
+        <a href="contact.html" class="btn btn-primary">Get in Touch</a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <span class="footer-name">Layth Abou Tafich</span>
+          <span class="footer-tagline">Photography</span>
+        </div>
+        <nav class="footer-nav" aria-label="Footer navigation">
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="portfolio.html">Portfolio</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="journey.html">Journey</a></li>
+            <li><a href="collaborations.html">Collaborations</a></li>
+            <li><a href="branding.html">Branding</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+        <p class="footer-copy">&copy; <span id="year"></span> Layth Abou Tafich. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/theme.js"></script>
+  <script src="js/motion.js"></script>
+  <script src="js/hero-video-switch.js"></script>
+</body>
+
+</html>
